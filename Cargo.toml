@@ -12,8 +12,8 @@ categories = ["development-tools", "command-line-utilities"]
 [dependencies]
 arboard = "3.6"
 crc32fast = "1"
-eframe = { version = "0.37", features = ["persistence"] }
-egui = { version = "0.37", features = ["monochrome_emoji_fonts"] }
+eframe = { version = "0.38", features = ["persistence"] }
+egui = { version = "0.38", features = ["monochrome_emoji_fonts"] }
 md-5 = "0.11"
 memchr = "2"
 rfd = "0.17"
